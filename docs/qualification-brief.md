@@ -3,7 +3,7 @@
 [Back to the README](../README.md)
 
 **Role:** Extracts qualification fields for an open deal from the meeting transcript, each backed by a verbatim quote, and writes them only as far as each field has earned.
-**Engine:** Claude Sonnet with a strict structured-output schema, validated by code · **Status:** built and tested as a library; it starts in shadow mode.
+**Engine:** Claude Sonnet with a strict structured-output schema, validated by code.
 
 ## Fields
 

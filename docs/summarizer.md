@@ -3,7 +3,7 @@
 [Back to the README](../README.md)
 
 **Role:** Turns a meeting transcript into a structured summary in Slack, and logs the summary and the transcript on the deal.
-**Engine:** n8n for the pipeline, Claude Sonnet for one summary call · **Status:** live.
+**Engine:** n8n for the pipeline, Claude Sonnet for one summary call.
 
 ## Pipeline
 

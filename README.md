@@ -52,7 +52,7 @@ Details on how they connect: [docs/architecture.md](docs/architecture.md).
 
 ## Walkthrough
 
-A fake meeting, from calendar to CRM.
+One meeting, from calendar to CRM.
 
 1. **The meeting ends.** Twenty minutes later the outcome engine picks it up. The calendar shows an external invitee, so it is a customer meeting. Attendance reports show the rep and the customer overlapped for more than five minutes.
 2. **Outcome.** The CRM value is still "scheduled", so it is not a rep's value. Teams says held, so the engine writes completed with high confidence and records it in its ledger. It also writes the attendance evidence and customer minutes.
